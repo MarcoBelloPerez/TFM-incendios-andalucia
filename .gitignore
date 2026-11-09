@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+data/raw/
+data/interim/
+*.mdb
+docs/referencias/*.zip
+
+# Documentación (se subirá más adelante)
+*.md

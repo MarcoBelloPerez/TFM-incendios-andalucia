@@ -1,0 +1,17 @@
+pandas>=2.2
+numpy
+pyarrow
+geopandas
+shapely
+pyproj
+pyogrio
+rasterio
+requests
+matplotlib
+seaborn
+folium
+openpyxl
+pdfplumber
+access-parser
+jupyter
+tqdm
