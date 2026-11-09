@@ -1,0 +1,31 @@
+IdMedioAereo,IdIdioma,Descripcion
+1,0,Aviones anfibios
+1,1,Avions amfibis
+1,2,Hegazkin anfibioak
+1,3,Avións anfibios
+1,4,Avions amfibis
+1,5,Avions amfibis
+2,0,Aviones de carga en tierra
+2,1,Avions de càrrega en terra
+2,2,Lurreko kargen planoak
+2,3,Avións de carga en terra
+2,4,Avions de càrrega en terra
+2,5,Avions de càrrega en terra
+3,0,Helicópteros de extinción
+3,1,Helicòpters d'extinció (dipòsit ventral)
+3,2,Extinction helikopteroak (ventral tank)
+3,3,Helicópteros de extinción (tanque ventral)
+3,4,Helicòpters d'extinció (dipòsit ventral)
+3,5,Helicòpters d'extinció (dipòsit ventral)
+4,0,Helicópteros para transporte de cuadrillas y extinción
+4,1,Helicòpters per a transport de quadrilles i extinció
+4,2,Koadrilen eta desagertzeko garraioko helikopteroak
+4,3,Helicópteros para transporte de bandas e extinción
+4,4,Helicòpters per a transport de quadrilles i extinció
+4,5,Helicòpters per a transport de quadrilles i extinció
+5,0,Aeronave de coordinación - observación
+5,1,Aeronau de coordinació
+5,2,Koordinazio hegazkina
+5,3,Avión de coordinación
+5,4,Aeronau de coordinació
+5,5,Aeronau de coordinació

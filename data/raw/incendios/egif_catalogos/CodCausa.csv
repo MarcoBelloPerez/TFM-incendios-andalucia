@@ -1,0 +1,523 @@
+IdCausa,IdIdioma,Descripcion,DescripcionCorta,IdCausaEuropa,DescripcionEuropa
+100,0,Rayo,Rayo,ES_100,Lightning
+100,1,Llamp,Llamp,ES_100,Lightning
+100,2,Tximista,Tximista,ES_100,Lightning
+100,3,Lóstgrego,Lóstgrego,ES_100,Lightning
+100,4,Llamp,Llamp,ES_100,Lightning
+100,5,Llamp,Llamp,ES_100,Lightning
+210,0,Otras quemas agrícolas,Quema agrícola (s.e.),ES_210,Agricultural burning
+210,1,Crema agrícola,Crema agrícola (s.e),ES_210,Agricultural burning
+210,2,Nekazaritza-erreketak,Nekazaritza-E. (z.g.),ES_210,Agricultural burning
+210,3,Queima agrícola,Queima Agrícola (s.e.),ES_210,Agricultural burning
+210,4,Crema agrícola,Crema agrícola (s.e),ES_210,Agricultural burning
+210,5,Crema agrícola,Crema agrícola (s.e),ES_210,Agricultural burning
+211,0,Quema agrícola (quema de rastrojos),Quemas de rastrojos,ES_211,Stubs burning
+211,1,Crema agrícola (crema de rostolls),Crema agrícola (rostolls),ES_211,Stubs burning
+211,2,Nekazaritza-erreketak (ibintze-erreketa),Nekazaritza-E. (Sastrakak),ES_211,Stubs burning
+211,3,Queima agrícola (queima de rastrollos),Queima Agrícola (rastrollos),ES_211,Stubs burning
+211,4,Crema agrícola (crema de rostolls),Crema agrícola (rostolls),ES_211,Stubs burning
+211,5,Crema agrícola (crema de rostolls),Crema agrícola (rostolls),ES_211,Stubs burning
+212,0,Quema de restos de poda,Quema agrícola (restos poda),ES_212,Burning of pruning derbies
+212,1,Crema agrícola (crema de restes de poda),Crema agricola (restes poda),ES_212,Burning of pruning derbies
+212,2,Nekazaritza-erreketak (inausketaren ondarren erreketa),Nekazaritza-E. (Inausketaren ondarrak),ES_212,Burning of pruning derbies
+212,3,Queima agrícola (queima de restos de poda),Queima agrícola (restos poda),ES_212,Burning of pruning derbies
+212,4,Crema agrícola (crema de restes de poda),Crema agricola (restes poda),ES_212,Burning of pruning derbies
+212,5,Crema agrícola (crema de restes d’esporgada),Crema agrícola (restes esporgada),ES_212,Burning of pruning derbies
+213,0,"Quema de restos agrícolas (viñas,etc)","Quema de restos agrícolas (viñas,etc)",ES_215,Other fires set for agricultural purposes
+213,1,"Crema de restes agrícoles (vinyes, etc.)",Crema de restes agrícoles,ES_215,Other fires set for agricultural purposes
+213,2," Nekazaritza hondarrak erretzea (mahastiak, etab.)", Nekazaritza hondarrak erretzea ,ES_215,Other fires set for agricultural purposes
+213,3," Queima de restos agrícolas (viñedos, etc.)", Queima de restos agrícolas,ES_215,Other fires set for agricultural purposes
+213,4,"Crema de restes agrícoles (vinyes, etc.)",Crema de restes agrícoles,ES_215,Other fires set for agricultural purposes
+213,5,"Crema de restes agrícoles (vinyes, etc.)",Crema de restes agrícoles,ES_215,Other fires set for agricultural purposes
+214,0,Quema de restos horto-frutícolas,Quema de restos horto-frutícolas,ES_215,Other fires set for agricultural purposes
+214,1, Crema de restes horto-frutícoles, Crema de restes horto-frutícoles,ES_215,Other fires set for agricultural purposes
+214,2, Baratzezaintza aztarnak erretzea, Baratzezaintza aztarnak erretzea,ES_215,Other fires set for agricultural purposes
+214,3, Queima de restos hortícolas, Queima de restos hortícolas,ES_215,Other fires set for agricultural purposes
+214,4, Crema de restes horto-frutícoles, Crema de restes horto-frutícoles,ES_215,Other fires set for agricultural purposes
+214,5, Crema de restes horto-frutícoles, Crema de restes horto-frutícoles,ES_215,Other fires set for agricultural purposes
+215,0,Quema de pacas,Quema de pacas,ES_215,Other fires set for agricultural purposes
+215,1, Crema de bales, Crema de bales,ES_215,Other fires set for agricultural purposes
+215,2, Baltsak erretzea, Baltsak erretzea,ES_215,Other fires set for agricultural purposes
+215,3, Fardos ardentes, Fardos ardentes,ES_215,Other fires set for agricultural purposes
+215,4, Crema de bales, Crema de bales,ES_215,Other fires set for agricultural purposes
+215,5, Crema de bales, Crema de bales,ES_215,Other fires set for agricultural purposes
+216,0,Quema para limpieza de fincas (excepto rastrojos),Quema para limpieza de fincas (excepto rastrojos),ES_215,Other fires set for agricultural purposes
+216,1, Crema per a neteja de finques (excepte rostolls), Crema per a neteja de finques,ES_215,Other fires set for agricultural purposes
+216,2,Quema para limpieza de fincas (excepto rastrojos),Quema para limpieza de fincas,ES_215,Other fires set for agricultural purposes
+216,3,Quema para limpieza de fincas (excepto rastrojos),Quema para limpieza de fincas,ES_215,Other fires set for agricultural purposes
+216,4, Crema per a neteja de finques (excepte rostolls), Crema per a neteja de finques,ES_215,Other fires set for agricultural purposes
+216,5, Crema per a neteja de finques (excepte rostolls), Crema per a neteja de finques,ES_215,Other fires set for agricultural purposes
+220,0,Otras quemas ganaderas,Otras quemas ganaderas (sin especificar),ES_220,Pasture regeneration burning
+220,1, Altres cremes ramaderes, Altres cremes ramaderes (sense especificar),ES_220,Pasture regeneration burning
+220,2, Abeltzaintzako bestelako erredurak, Abeltzaintzako bestelako erredurak (zehaztugabea),ES_220,Pasture regeneration burning
+220,3,Outras quemaduras de gando,Outras quemaduras de gando (sen especificar),ES_220,Pasture regeneration burning
+220,4, Altres cremes ramaderes, Altres cremes ramaderes (sense especificar),ES_220,Pasture regeneration burning
+220,5, Altres cremes ramaderes, Altres cremes ramaderes (sense especificar),ES_220,Pasture regeneration burning
+221,0,Quema de matorral,Quema de matorral,ES_221,Bush Burning
+221,1, Crema de matoll, Crema de matoll,ES_221,Bush Burning
+221,2, Garbiketa sasiak, Garbiketa sasiak,ES_221,Bush Burning
+221,3, Matorral ardente, Matorral ardente,ES_221,Bush Burning
+221,4, Crema de matoll, Crema de matoll,ES_221,Bush Burning
+221,5, Crema de matoll, Crema de matoll,ES_221,Bush Burning
+222,0,Quema de herbáceas,Quema de herbáceas,ES_222,Burning of herbaceous
+222,1, Crema dherbàcies, Crema dherbàcies,ES_222,Burning of herbaceous
+222,2, Belar erretzea, Belar erretzea,ES_222,Burning of herbaceous
+222,3, Queima herbácea, Queima herbácea,ES_222,Burning of herbaceous
+222,4, Crema dherbàcies, Crema dherbàcies,ES_222,Burning of herbaceous
+222,5, Crema dherbàcies, Crema dherbàcies,ES_222,Burning of herbaceous
+230,0,Otras quemas en trabajos forestales (conocidas),Otras quemas en trabajos forestales (conocidas),ES_203,Forest works
+230,1,Altres cremes en treballs forestals (conegudes),Altres cremes en treballs forestals (conegudes),ES_203,Forest works
+230,2,Basoetako beste erredurak (ezagunak),Basoetako beste erredurak (ezagunak),ES_203,Forest works
+230,3,Outras quemaduras nas obras forestales (coñecidas),Outras quemaduras nas obras forestales (coñecidas),ES_203,Forest works
+230,4,Altres cremes en treballs forestals (conegudes),Altres cremes en treballs forestals (conegudes),ES_203,Forest works
+230,5,Altres cremes en treballs forestals (conegudes),Altres cremes en treballs forestals (conegudes),ES_203,Forest works
+231,0,Quemas de eliminación de restos forestales,Quemas de eliminación de restos forestales,ES_203,Forest works
+231,1,Cremes deliminació de restes forestals,Cremes deliminació de restes forestals,ES_203,Forest works
+231,2,Basoko hondakinak ezabatzea,Basoko hondakinak ezabatzea,ES_203,Forest works
+231,3,Queima de eliminación de residuos,Queima de eliminación de residuos,ES_203,Forest works
+231,4,Cremes deliminació de restes forestals,Cremes deliminació de restes forestals,ES_203,Forest works
+231,5,Cremes deliminació de restes forestals,Cremes deliminació de restes forestals,ES_203,Forest works
+240,0,Otros tipos de hogueras (conocidas),Otros tipos de hogueras (conocidas),ES_240,Campfires
+240,1,Altres tipus de fogueres (conegudes),Altres tipus de fogueres (conegudes),ES_240,Campfires
+240,2,Beste mota batzuk suak (ezagunak),Beste mota batzuk suak (ezagunak),ES_240,Campfires
+240,3,Outros tipos de hogueras (coñecidas),Outros tipos de hogueras (coñecidas),ES_240,Campfires
+240,4,Altres tipus de fogueres (conegudes),Altres tipus de fogueres (conegudes),ES_240,Campfires
+240,5,Altres tipus de fogueres (conegudes),Altres tipus de fogueres (conegudes),ES_240,Campfires
+241,0,Hogueras,Hogueras,ES_240,Campfires
+241,1,Fogueres,Fogueres,ES_240,Campfires
+241,2,Suak,Suak,ES_240,Campfires
+241,3,Fogueiras,Fogueiras,ES_240,Campfires
+241,4,Fogueres,Fogueres,ES_240,Campfires
+241,5,Fogueres,Fogueres,ES_240,Campfires
+242,0,Barbacoas fijas,Barbacoas fijas,ES_240,Campfires
+242,1,Barbacoes fixes,Barbacoes fixes,ES_240,Campfires
+242,2,Barbakoak errea,Barbakoak errea,ES_240,Campfires
+242,3,Barbacoas fixadas,Barbacoas fixadas,ES_240,Campfires
+242,4,Barbacoes fixes,Barbacoes fixes,ES_240,Campfires
+242,5,Barbacoes fixes,Barbacoes fixes,ES_240,Campfires
+243,0,"Hogueras y barbacoas -Elementos portátiles (hornilllos, etc.)","Hogueras y barbacoas - Elementos portátiles (hornilllos, etc.)",ES_240,Campfires
+243,1,"Fogueres i barbacoes Elements portàtils (hornilllos, etc.)","Elementos portátiles (hornilllos, etc.)",ES_240,Campfires
+243,2,"Hozkailuak eta barbakoak - Elementu eramangarriak (erregailuak, etab.)","Hozkailuak eta barbakoak - Elementu eramangarriak (erregailuak, etab.)",ES_240,Campfires
+243,3,"Fogatas e grellas - Elementos portátiles (queimadores, etc.)","Fogatas e grellas - Elementos portátiles (queimadores, etc.)",ES_240,Campfires
+243,4,"Fogueres i barbacoes Elements portàtils (hornilllos, etc.)","Elementos portátiles (hornilllos, etc.)",ES_240,Campfires
+243,5,"Fogueres i barbacoes Elements portàtils (hornilllos, etc.)","Elementos portátiles (hornilllos, etc.)",ES_240,Campfires
+244,0,Vertidos de brasas y/o cenizas,Vertidos de brasas y/o cenizas,ES_240,Campfires
+244,1,Abocaments de brases i / o cendres,Abocaments de brases i / o cendres,ES_240,Campfires
+244,2,Baleak eta / edo errautsak igortzea,Baleak eta / edo errautsak igortzea,ES_240,Campfires
+244,3,Emisións de brasas e / ou cinzas,Emisións de brasas e / ou cinzas,ES_240,Campfires
+244,4,Abocaments de brases i / o cendres,Abocaments de brases i / o cendres,ES_240,Campfires
+244,5,Abocaments de brases i / o cendres,Abocaments de brases i / o cendres,ES_240,Campfires
+250,0,Fumadores,Fumadores,ES_250,Smokers
+250,1,Fumadors,Fumadors,ES_250,Smokers
+250,2,Erretzaileak,Erretzaileak,ES_250,Smokers
+250,3,Fumadores,Fumadores,ES_250,Smokers
+250,4,Fumadors,Fumadors,ES_250,Smokers
+250,5,Fumadors,Fumadors,ES_250,Smokers
+260,0,Otros incendios  por quema de basuras (conocidas),Otros incendios  por quema de basuras (conocidas),ES_260,Rubbish burning
+260,1,Altres incendis per crema descombraries (conegudes),Altres incendis per crema descombraries (conegudes),ES_260,Rubbish burning
+260,2,Beste suteak zaborra erretzea (ezaguna),Beste suteak zaborra erretzea (ezaguna),ES_260,Rubbish burning
+260,3,Outros incendios pola queima de lixo (coñecido),Outros incendios pola queima de lixo (coñecido),ES_260,Rubbish burning
+260,4,Altres incendis per crema descombraries (conegudes),Altres incendis per crema descombraries (conegudes),ES_260,Rubbish burning
+260,5,Altres incendis per crema descombraries (conegudes),Altres incendis per crema descombraries (conegudes),ES_260,Rubbish burning
+261,0,Punto ilegal de vertidos/ Zona de acumulación de basuras,Punto ilegal de vertidos/ Zona de acumulación de basuras,ES_260,Rubbish burning
+261,1,Punt il·legal dabocaments / Zona dacumulació descombraries,Punt il·legal dabocaments / Zona dacumulació descombraries,ES_260,Rubbish burning
+261,2,Isurketa puntu ilegala / Hondakinen metaketa gunea,Isurketa puntu ilegala / Hondakinen metaketa gunea,ES_260,Rubbish burning
+261,3,Punto de derramamento ilegal / área de acumulación de lixo,Punto de derramamento ilegal / área de acumulación de lixo,ES_260,Rubbish burning
+261,4,Punt il·legal dabocaments / Zona dacumulació descombraries,Punt il·legal dabocaments / Zona dacumulació descombraries,ES_260,Rubbish burning
+261,5,Punt il·legal dabocaments / Zona dacumulació descombraries,Punt il·legal dabocaments / Zona dacumulació descombraries,ES_260,Rubbish burning
+262,0,Quema puntual de basura,Quema puntual de basura,ES_260,Rubbish burning
+262,1,Crema puntual descombraries,Crema puntual descombraries,ES_260,Rubbish burning
+262,2,Zaborra erretzea puntuala,Zaborra erretzea puntuala,ES_260,Rubbish burning
+262,3, Queima puntual de lixo, Queima puntual de lixo,ES_260,Rubbish burning
+262,4,Crema puntual descombraries,Crema puntual descombraries,ES_260,Rubbish burning
+262,5,Crema puntual descombraries,Crema puntual descombraries,ES_260,Rubbish burning
+270,0,Escape de vertedero,Escape de vertedero,ES_270,Escape from a garbage dump
+270,1,Fuites dabocador,Fuites dabocador,ES_270,Escape from a garbage dump
+270,2,Zabortegi-ihesbidea,Zabortegi-ihesbidea,ES_270,Escape from a garbage dump
+270,3,Escapes de vertedoiro,Escapes de vertedoiro,ES_270,Escape from a garbage dump
+270,4,Fuites dabocador,Fuites dabocador,ES_270,Escape from a garbage dump
+270,5,Escapaments dabocador,Escapaments dabocador,ES_270,Escape from a garbage dump
+280,0,Otras quemas de limpieza,Otras quemas de limpieza (sin especificar),ES_280,Bush burning
+280,1,Altres cremes de neteja,Altres cremes de neteja (sense especificar),ES_280,Bush burning
+280,2,Beste garbiketa erredurak,Beste garbiketa erredurak (zehaztugabea),ES_280,Bush burning
+280,3,Outras queimaduras de limpeza,Outras queimaduras de limpeza (sen especificar),ES_280,Bush burning
+280,4,Altres cremes de neteja,Altres cremes de neteja (sense especificar),ES_280,Bush burning
+280,5,Altres cremes de neteja,Altres cremes de neteja (sense especificar),ES_280,Bush burning
+281,0,Limpieza de vegetación próxima a edificaciones,Limpieza de vegetación próxima a edificaciones,ES_281,Bush burning near to buildings
+281,1,Neteja de vegetació pròxima a edificacions,Neteja de vegetació pròxima a edificacions,ES_281,Bush burning near to buildings
+281,2,Eraikinetatik hurbileko landaretza garbitzea,Eraikinetatik hurbileko landaretza garbitzea,ES_281,Bush burning near to buildings
+281,3,Vegetación de limpeza preto dos edificios,Vegetación de limpeza preto dos edificios,ES_281,Bush burning near to buildings
+281,4,Neteja de vegetació pròxima a edificacions,Neteja de vegetació pròxima a edificacions,ES_281,Bush burning near to buildings
+281,5,Neteja de vegetació pròxima a edificacions,Neteja de vegetació pròxima a edificacions,ES_281,Bush burning near to buildings
+282,0,"Limpieza de accesos (pistas, caminos , sendas, etc)","Limpieza de accesos (pistas, caminos , sendas, etc)",ES_282,Bush burning with the purpose of clearing tracks and paths
+282,1,"Neteja daccessos (pistes, camins, sendes, etc)","Neteja daccessos (pistes, camins, sendes, etc)",ES_282,Bush burning with the purpose of clearing tracks and paths
+282,2,"Sarbideen garbiketa (ibilbideak, errepideak, bideak, etab.)","Sarbideen garbiketa (ibilbideak, errepideak, bideak, etab.)",ES_282,Bush burning with the purpose of clearing tracks and paths
+282,3,"Limpeza de accesos (vías, estradas, camiños, etc.)","Limpeza de accesos (vías, estradas, camiños, etc.)",ES_282,Bush burning with the purpose of clearing tracks and paths
+282,4,"Neteja daccessos (pistes, camins, sendes, etc)","Neteja daccessos (pistes, camins, sendes, etc)",ES_282,Bush burning with the purpose of clearing tracks and paths
+282,5,"Neteja daccessos (pistes, camins, sendes, etc)","Neteja daccessos (pistes, camins, sendes, etc)",ES_282,Bush burning with the purpose of clearing tracks and paths
+283,0,"Limpieza de vegetación para control de animales nocivos (plagas, conejos, etc.)","Limpieza de vegetación para control de animales nocivos (plagas, conejos, etc.)",ES_283,Bush burning to eliminate refuges of harmful fauna
+283,1,"Neteja de vegetació per a control danimals nocius (plagues, conills, etc.)","Neteja de vegetació per a control danimals nocius (plagues, conills, etc.)",ES_283,Bush burning to eliminate refuges of harmful fauna
+283,2,"Limpieza de vegetación para control de animales nocivos (plagas, conejos, etc.)","Limpieza de vegetación para control de animales nocivos (plagas, conejos, etc.)",ES_283,Bush burning to eliminate refuges of harmful fauna
+283,3,"Limpeza da vexetación para o control de animais nocivos (pragas, coellos, etc.)","Limpeza da vexetación para o control de animais nocivos (pragas, coellos, etc.)",ES_283,Bush burning to eliminate refuges of harmful fauna
+283,4,"Neteja de vegetació per a control danimals nocius (plagues, conills, etc.)","Neteja de vegetació per a control danimals nocius (plagues, conills, etc.)",ES_283,Bush burning to eliminate refuges of harmful fauna
+283,5,"Neteja de vegetació per a control danimals nocius (plagues, conills, etc.)","Neteja de vegetació per a control danimals nocius (plagues, conills, etc.)",ES_283,Bush burning to eliminate refuges of harmful fauna
+284,0,Limpieza de lindes y bordes de finca,Limpieza de lindes y bordes de finca,ES_213,Fires on the boundaries of farms or plots
+284,1,Neteja de límits i vores de finca,Neteja de límits i vores de finca,ES_213,Fires on the boundaries of farms or plots
+284,2,Baserriko ertzak eta mugak garbitu,Baserriko ertzak eta mugak garbitu,ES_213,Fires on the boundaries of farms or plots
+284,3,Limpar bordos e bordos da facenda,Limpar bordos e bordos da facenda,ES_213,Fires on the boundaries of farms or plots
+284,4,Neteja de límits i vores de finca,Neteja de límits i vores de finca,ES_213,Fires on the boundaries of farms or plots
+284,5,Neteja de límits i vores de finca,Neteja de límits i vores de finca,ES_213,Fires on the boundaries of farms or plots
+285,0,"Limpiezas de riberas y cauces (Cañar, etc)","Limpiezas de riberas y cauces (Cañar, etc)",ES_215,Other fires set for agricultural purposes
+285,1,"Neteges de riberes i lleres (Cañar, etc)","Neteges de riberes i lleres (Cañar, etc)",ES_215,Other fires set for agricultural purposes
+285,2,"Banku eta kanalen garbiketa (Cañar, etab.)","Banku eta kanalen garbiketa (Cañar, etab.)",ES_215,Other fires set for agricultural purposes
+285,3,"Limpeza de bancos e canles (Cañar, etc.)","Limpeza de bancos e canles (Cañar, etc.)",ES_215,Other fires set for agricultural purposes
+285,4,"Neteges de riberes i lleres (Cañar, etc)","Neteges de riberes i lleres (Cañar, etc)",ES_215,Other fires set for agricultural purposes
+285,5,"Neteges de riberes i lleres (Cañar, etc)","Neteges de riberes i lleres (Cañar, etc)",ES_215,Other fires set for agricultural purposes
+286,0,"Limpieza de infraestructuras de riego (acequias,cavas, etc.)","Limpieza de infraestructuras de riego (acequias,cavas, etc.)",ES_214,Fires in the edges of irrigation ditches
+286,1,"Neteja dinfraestructures de reg (sèquies, caves, etc.)","Neteja dinfraestructures de reg (sèquies, caves, etc.)",ES_214,Fires in the edges of irrigation ditches
+286,2,"Ureztapen azpiegituren garbiketa (garbiketak, upategiak, etab.)","Ureztapen azpiegituren garbiketa (garbiketak, upategiak, etab.)",ES_214,Fires in the edges of irrigation ditches
+286,3,"Limpeza das infraestruturas de rega (gabias, bodegas, etc.)","Limpeza das infraestruturas de rega (gabias, bodegas, etc.)",ES_214,Fires in the edges of irrigation ditches
+286,4,"Neteja dinfraestructures de reg (sèquies, caves, etc.)","Neteja dinfraestructures de reg (sèquies, caves, etc.)",ES_214,Fires in the edges of irrigation ditches
+286,5,"Neteja dinfraestructures de reg (sèquies, caves, etc.)","Neteja dinfraestructures de reg (sèquies, caves, etc.)",ES_214,Fires in the edges of irrigation ditches
+290,0,Otras causas no intencionales,Otras causas no intencionales (sin especificar),ES_290,Other negligence
+290,1,Altres causes no intencionals,Altres causes no intencionals (sense determinar),ES_290,Other negligence
+290,2,Beste nahigabeko arrazoiak,Beste nahigabeko arrazoiak (zehaztugabea),ES_290,Other negligence
+290,3,Outras causas non intencionadas,Outras causas non intencionadas (indeterminadas),ES_290,Other negligence
+290,4,Altres causes no intencionals,Altres causes no intencionals (sense determinar),ES_290,Other negligence
+290,5,Altres causes no intencionals,Altres causes no intencionals (sense determinar),ES_290,Other negligence
+291,0,Apicultura,Apicultura,ES_291, Apiculture
+291,1,Apicultura,Apicultura,ES_291, Apiculture
+291,2,Erlezaintza,Erlezaintza,ES_291, Apiculture
+291,3,Apicultura,Apicultura,ES_291, Apiculture
+291,4,Apicultura,Apicultura,ES_291, Apiculture
+291,5,Apicultura,Apicultura,ES_291, Apiculture
+292,0,"Fuegos artificiales (petardos, cohetes,etc.)","Fuegos artificiales (petardos, cohetes,etc.)",ES_292,Fire works
+292,1,"Focs artificials (petards, coets, etc..)","Focs artificials (petards, coets, etc..)",ES_292,Fire works
+292,2,"Su artifizialak (suziriak, koheteak, etab.)","Su artifizialak (suziriak, koheteak, etab.)",ES_292,Fire works
+292,3,"Fogos de artificio (foguetes, foguetes, etc.)","Fogos de artificio (foguetes, foguetes, etc.)",ES_292,Fire works
+292,4,"Focs artificials (petards, coets, etc..)","Focs artificials (petards, coets, etc..)",ES_292,Fire works
+292,5,"Focs artificials (petards, coets, etc..)","Focs artificials (petards, coets, etc..)",ES_292,Fire works
+293,0,Globos aerostáticos,Globos aerostáticos,ES_293,Hot air ballon
+293,1,globus aerostàtics,globus aerostàtics,ES_293,Hot air ballon
+293,2,Hot air globoak,Hot air globoak,ES_293,Hot air ballon
+293,3,Globos de aire quente,Globos de aire quente,ES_293,Hot air ballon
+293,4,globus aerostàtics,globus aerostàtics,ES_293,Hot air ballon
+293,5,globus aerostàtics,globus aerostàtics,ES_293,Hot air ballon
+294,0,"Gamberradas, juegos de niños (quema de pelusa de chopo, etc)","Gamberradas, juegos de niños (quema de pelusa de chopo, etc)",ES_294,Kid games
+294,1,"Gamberrades, jocs de nens (crema de borrissol de pollancre, etc.)","Gamberrades, jocs de nens (crema de borrissol de pollancre, etc.)",ES_294,Kid games
+294,2,"Gamberradas, haurrentzako jolasak (poplar fluff erretzea, etab.)","Gamberradas, haurrentzako jolasak (poplar fluff erretzea, etab.)",ES_294,Kid games
+294,3,"Gamberradas, xogos infantís (queimadura de peluca de álamo, etc.)","Gamberradas, xogos infantís (queimadura de peluca de álamo, etc.)",ES_294,Kid games
+294,4,"Gamberrades, jocs de nens (crema de borrissol de pollancre, etc.)","Gamberrades, jocs de nens (crema de borrissol de pollancre, etc.)",ES_294,Kid games
+294,5,"Gamberrades, jocs de nens (crema de borrissol de pollancre, etc.)","Gamberrades, jocs de nens (crema de borrissol de pollancre, etc.)",ES_294,Kid games
+295,0,Quema de restos de poda o jardinería en urbanizaciones,Quema de restos de poda o jardinería en urbanizaciones,ES_295,Burning of pruning rests from gardens
+295,1,Crema de restes de poda o jardineria en urbanitzacions,Crema de restes de poda o jardineria en urbanitzacions,ES_295,Burning of pruning rests from gardens
+295,2,Inausketak edo urbanizazioetan lorategiak erretzea,Inausketak edo urbanizazioetan lorategiak erretzea,ES_295,Burning of pruning rests from gardens
+295,3,Queima de restos de poda ou xardinería en urbanizacións,Queima de restos de poda ou xardinería en urbanizacións,ES_295,Burning of pruning rests from gardens
+295,4,Crema de restes de poda o jardineria en urbanitzacions,Crema de restes de poda o jardineria en urbanitzacions,ES_295,Burning of pruning rests from gardens
+295,5,Crema de restes de poda o jardineria en urbanitzacions,Crema de restes de poda o jardineria en urbanitzacions,ES_295,Burning of pruning rests from gardens
+296,0,Empleo de explosivos,Empleo de explosivos,ES_296,Fires due other negligence cause
+296,1, Ocupació dexplosius,Ocupació dexplosius,ES_296,Fires due other negligence cause
+296,2,Lehergailuak erabiltzea,Lehergailuak erabiltzea,ES_296,Fires due other negligence cause
+296,3,Uso de explosivos,Uso de explosivos,ES_296,Fires due other negligence cause
+296,4,Ocupació dexplosius,Ocupació dexplosius,ES_296,Fires due other negligence cause
+296,5,Ocupació dexplosius,Ocupació dexplosius,ES_296,Fires due other negligence cause
+297,0,"Incendios en infraestructuras (edificios, naves, mobiliario urbano, etc)","Incendios en infraestructuras (edificios, naves, mobiliario urbano, etc)",ES_296,Fires due other negligence cause
+297,1,"Incendis en infraestructures (edificis, naus, mobiliari urbà, etc)","Incendis en infraestructures (edificis, naus, mobiliari urbà, etc)",ES_296,Fires due other negligence cause
+297,2,"Azpiegituretan (eraikinak, eraikinak, kale-altzariak, eta abar)","Azpiegituretan (eraikinak, eraikinak, kale-altzariak, eta abar)",ES_296,Fires due other negligence cause
+297,3,"Incendios en infraestruturas (edificios, edificios, mobiliario urbano, etc.)","Incendios en infraestruturas (edificios, edificios, mobiliario urbano, etc.)",ES_296,Fires due other negligence cause
+297,4,"Incendis en infraestructures (edificis, naus, mobiliari urbà, etc)","Incendis en infraestructures (edificis, naus, mobiliari urbà, etc)",ES_296,Fires due other negligence cause
+297,5,"Incendis en infraestructures (edificis, naus, mobiliari urbà, etc)","Incendis en infraestructures (edificis, naus, mobiliari urbà, etc)",ES_296,Fires due other negligence cause
+298,0,Herraduras de caballo,Herraduras de caballo,ES_296,Fires due other negligence cause
+298,1,Ferradures de cavall,Ferradures de cavall,ES_296,Fires due other negligence cause
+298,2,Horse Horseshoes,Horse Horseshoes,ES_296,Fires due other negligence cause
+298,3,Ferradura de cabalo,Ferradura de cabalo,ES_296,Fires due other negligence cause
+298,4,Ferradures de cavall,Ferradures de cavall,ES_296,Fires due other negligence cause
+298,5,Ferradures de cavall,Ferradures de cavall,ES_296,Fires due other negligence cause
+299,0,"Ritos pseudoreligiosos, satanismo, etc","Ritos pseudoreligiosos, satanismo, etc",ES_296,Fires due other negligence cause
+299,1,"Ritus pseudoreligiosos, satanisme, etc.","Ritus pseudoreligiosos, satanisme, etc.",ES_296,Fires due other negligence cause
+299,2,"Errito pseudo-erlijiosoak, Satanismoa, etab.","Errito pseudo-erlijiosoak, Satanismoa, etab.",ES_296,Fires due other negligence cause
+299,3,"Ritos pseudo-relixiosos, Satanismo, etc.","Ritos pseudo-relixiosos, Satanismo, etc.",ES_296,Fires due other negligence cause
+299,4,"Ritus pseudoreligiosos, satanisme, etc.","Ritus pseudoreligiosos, satanisme, etc.",ES_296,Fires due other negligence cause
+299,5,"Ritus pseudoreligiosos, satanisme, etc.","Ritus pseudoreligiosos, satanisme, etc.",ES_296,Fires due other negligence cause
+300,0,Quema de cables para extraer cobre,Quema de cables para extraer cobre,ES_296,Fires due other negligence cause
+300,1,Crema de cables per extreure coure,Crema de cables per extreure coure,ES_296,Fires due other negligence cause
+300,2,Kobrea erauzteko kableak erauzteko,Kobrea erauzteko kableak erauzteko,ES_296,Fires due other negligence cause
+300,3,Queima de cables para extraer cobre,Queima de cables para extraer cobre,ES_296,Fires due other negligence cause
+300,4,Crema de cables per extreure coure,Crema de cables per extreure coure,ES_296,Fires due other negligence cause
+300,5,Crema de cables per extreure coure,Crema de cables per extreure coure,ES_296,Fires due other negligence cause
+301,0,Pavesas de incendios próximos,Pavesas de incendios próximos,ES_296,Fires due other negligence cause
+301,1,Pavesas dincendis propers,Pavesas dincendis propers,ES_296,Fires due other negligence cause
+301,2,Sutondoak datoz,Sutondoak datoz,ES_296,Fires due other negligence cause
+301,3,Abrigo de lume chegando,Abrigo de lume chegando,ES_296,Fires due other negligence cause
+301,4,Pavesas dincendis propers,Pavesas dincendis propers,ES_296,Fires due other negligence cause
+301,5,Pavesas dincendis propers,Pavesas dincendis propers,ES_296,Fires due other negligence cause
+302,0,"Caza (cartuchos, cañones de redes, etc)","Caza (cartuchos, cañones de redes, etc)", , 
+302,1,"Caça (cartutxos, canons de xarxes, etc)","Caça (cartutxos, canons de xarxes, etc)", , 
+302,2,"Ehiza (kartutxoak, kanoi garbiak ...)","Ehiza (kartutxoak, kanoi garbiak ...)", , 
+302,3,"Caza (cartuchos, canóns netos, etc.)","Caza (cartuchos, canóns netos, etc.)", , 
+302,4,"Caça (cartutxos, canons de xarxes, etc)","Caça (cartutxos, canons de xarxes, etc)", , 
+302,5,"Caça (cartutxos, canons de xarxes, etc)","Caça (cartutxos, canons de xarxes, etc)", , 
+303,0,Escape de chispas desde chimeneas,Escape de chispas desde chimeneas, , 
+303,1,Fuita despurnes des xemeneies,Fuita despurnes des xemeneies, , 
+303,2,Txinpartak tximinietatik ihes egiten dute,Txinpartak tximinietatik ihes egiten dute, , 
+303,3,As chispas escapan das chemineas,As chispas escapan das chemineas, , 
+303,4,Fuita despurnes des xemeneies,Fuita despurnes des xemeneies, , 
+303,5,Fuita despurnes des xemeneies,Fuita despurnes des xemeneies, , 
+310,0,Otras causas por ferrocarril,Otras causas por ferrocarril (sin especificar),ES_310,Railway
+310,1,Outras causas por ferrocarril,Outras causas por ferrocarril (sen especificar),ES_310,Railway
+310,2,Beste arrazoi batzuk trenez,Beste arrazoi batzuk trenez (zehaztu gabe),ES_310,Railway
+310,3,Outras causas por ferrocarril,Outras causas por ferrocarril (sen especificar),ES_310,Railway
+310,4,Outras causas por ferrocarril,Outras causas por ferrocarril (sen especificar),ES_310,Railway
+310,5,Outras causas por ferrocarril,Outras causas por ferrocarril (sen especificar),ES_310,Railway
+311,0,Ferrocarril (provocado por el convoy),Ferrocarril (provocado por el convoy),ES_310,Railway
+311,1,Ferrocarril (provocat pel comboi),Ferrocarril (provocat pel comboi),ES_310,Railway
+311,2,Trenbidea (konboiak eragindakoa),Trenbidea (konboiak eragindakoa),ES_310,Railway
+311,3,Ferroviario (causado polo convoy),Ferroviario (causado polo convoy),ES_310,Railway
+311,4,Ferrocarril (provocat pel comboi),Ferrocarril (provocat pel comboi),ES_310,Railway
+311,5,Ferrocarril (provocat pel comboi),Ferrocarril (provocat pel comboi),ES_310,Railway
+312,0,Ferrocarril (Catenaria),Catenaria,ES_310,Railway
+312,1,Catenaria,Catenaria,ES_310,Railway
+312,2,Trenbidea,Trenbidea,ES_310,Railway
+312,3,Catenaria,Catenaria,ES_310,Railway
+312,4,Catenaria,Catenaria,ES_310,Railway
+312,5,Catenaria,Catenaria,ES_310,Railway
+320,0,Otras causas por líneas eléctricas,Otras causas por líneas eléctricas (sin especificar),ES_320,Electric lines
+320,1,Altres causes per línies elèctriques,Altres causes per línies elèctriques (sense especificar),ES_320,Electric lines
+320,2,Beste arrazoi batzuek energia lerroek,Beste arrazoi batzuek energia lerroek (zehaztugabea),ES_320,Electric lines
+320,3,Outras causas por liñas de enerxía,Outras causas por liñas de enerxía (sen especificar),ES_320,Electric lines
+320,4,Altres causes per línies elèctriques,Altres causes per línies elèctriques (sense especificar),ES_320,Electric lines
+320,5,Altres causes per línies elèctriques,Altres causes per línies elèctriques (sense especificar),ES_320,Electric lines
+321,0,Caída de torreta,Caída de torreta,ES_320,Electric lines
+321,1,Caiguda de torreta,Caiguda de torreta,ES_320,Electric lines
+321,2,Turret erori,Turret erori,ES_320,Electric lines
+321,3,Caída da torre,Caída da torre,ES_320,Electric lines
+321,4,Caiguda de torreta,Caiguda de torreta,ES_320,Electric lines
+321,5,Caiguda de torreta,Caiguda de torreta,ES_320,Electric lines
+322,0,Rotura de tendido eléctrico,Rotura de tendido eléctrico,ES_320,Electric lines
+322,1,Ruptura de línia elèctrica,Ruptura de línia elèctrica,ES_320,Electric lines
+322,2,Elektrizitatearen jaitsiera,Elektrizitatearen jaitsiera,ES_320,Electric lines
+322,3,Pausa de electricidade,Pausa de electricidade,ES_320,Electric lines
+322,4,Ruptura de línia elèctrica,Ruptura de línia elèctrica,ES_320,Electric lines
+322,5,Ruptura de línia elèctrica,Ruptura de línia elèctrica,ES_320,Electric lines
+323,0,Impactos o contactos con fauna,Impactos o contactos con fauna,ES_320,Electric lines
+323,1,Impactes o contactes amb fauna,Impactes o contactes amb fauna,ES_320,Electric lines
+323,2,Faunaren eraginak edo kontaktuak,Faunaren eraginak edo kontaktuak,ES_320,Electric lines
+323,3,Impactos ou contactos coa fauna,Impactos ou contactos coa fauna,ES_320,Electric lines
+323,4,Impactes o contactes amb fauna,Impactes o contactes amb fauna,ES_320,Electric lines
+323,5,Impactes o contactes amb fauna,Impactes o contactes amb fauna,ES_320,Electric lines
+324,0,Impactos o contactos con vegetación,Impactos o contactos con vegetación,ES_320,Electric lines
+324,1,Impactes o contactes amb vegetació,Impactes o contactes amb vegetació,ES_320,Electric lines
+324,2,Landaretza duten eraginak edo kontaktuak,Landaretza duten eraginak edo kontaktuak,ES_320,Electric lines
+324,3,Impactos ou contactos coa vexetación,Impactos ou contactos coa vexetación,ES_320,Electric lines
+324,4,Impactes o contactes amb vegetació,Impactes o contactes amb vegetació,ES_320,Electric lines
+324,5,Impactes o contactes amb vegetació,Impactes o contactes amb vegetació,ES_320,Electric lines
+325,0,"Impactos o contactos con otros elementos (vehículos, personas, etc)","Impactos o contactos con otros elementos (vehículos, personas,etc)",ES_320,Electric lines
+325,1,"Impactes o contactes amb altres elements (vehicles, persones, etc)","Impactes o contactes amb altres elements (vehicles, persones, etc)",ES_320,Electric lines
+325,2,"Eraginak edo beste elementu batzuekin kontaktuak (ibilgailuak, pertsonak, etk)","Eraginak edo beste elementu batzuekin kontaktuak (ibilgailuak, pertsonak, etk)",ES_320,Electric lines
+325,3,"Impactos ou contactos con outros elementos (vehículos, persoas, etc)","Impactos ou contactos con outros elementos (vehículos, persoas, etc)",ES_320,Electric lines
+325,4,"Impactes o contactes amb altres elements (vehicles, persones, etc)","Impactes o contactes amb altres elements (vehicles, persones, etc)",ES_320,Electric lines
+325,5,"Impactes o contactes amb altres elements (vehicles, persones, etc)","Impactes o contactes amb altres elements (vehicles, persones, etc)",ES_320,Electric lines
+326,0,Transformadores de la red eléctrica,Transformadores de la red eléctrica,ES_320,Electric lines
+326,1,Transformadors de la xarxa elèctrica,Transformadors de la xarxa elèctrica,ES_320,Electric lines
+326,2,Sare elektrikoaren transformadoreak,Sare elektrikoaren transformadoreak,ES_320,Electric lines
+326,3,Transformadores da rede eléctrica,Transformadores da rede eléctrica,ES_320,Electric lines
+326,4,Transformadors de la xarxa elèctrica,Transformadors de la xarxa elèctrica,ES_320,Electric lines
+326,5,Transformadors de la xarxa elèctrica,Transformadors de la xarxa elèctrica,ES_320,Electric lines
+327,0,Aerogenerador,Aerogenerador,ES_320,Electric lines
+327,1,Aerogenerador,Aerogenerador,ES_320,Electric lines
+327,2,Aerosorgailu,Aerosorgailu,ES_320,Electric lines
+327,3,Turbina de vento,Turbina de vento,ES_320,Electric lines
+327,4,Aerogenerador,Aerogenerador,ES_320,Electric lines
+327,5,Aerogenerador,Aerogenerador,ES_320,Electric lines
+328,0,Huerto solar/placas solares,Huerto solar/placas solares,ES_320,Electric lines
+328,1,Huerto solar/placas solares,Huerto solar/placas solares,ES_320,Electric lines
+328,2,Huerto solar/placas solares,Huerto solar/placas solares,ES_320,Electric lines
+328,3,Huerto solar/placas solares,Huerto solar/placas solares,ES_320,Electric lines
+328,4,Huerto solar/placas solares,Huerto solar/placas solares,ES_320,Electric lines
+328,5,Huerto solar/placas solares,Huerto solar/placas solares,ES_320,Electric lines
+330,0,Otro tipo de motores o maquinaria (sin especificar),Mot. y Maq. (s.e.),ES_330,Engines and machinery
+330,1,Motors i maquines (sense especificar),Otro tipo de motores o maquinaria (sin especificar),ES_330,Engines and machinery
+330,2,Motoreak eta makinak (zehaztu gabe),Motoreak eta makinak (z.g.),ES_330,Engines and machinery
+330,3,Motores e máquinas(sen especificar),Mot. e Maq. (s.e),ES_330,Engines and machinery
+330,4,Motors i maquines (sense especificar),Mot.i Maq. (s.e),ES_330,Engines and machinery
+330,5,Motors i maquines (sense especificar),Mot.i Maq. (s.e),ES_330,Engines and machinery
+331,0,Maquinaria (cosechadoras),Maquinaria (cosechadoras),ES_331,Harvesters
+331,1,Maquines (recol·lectores),Maq. (Recol·lectores),ES_331,Harvesters
+331,2,Makinak (uztamakina),Makinak (uztamakina),ES_331,Harvesters
+331,3,Máquinas (mocolleitadoras),Maq. (Mocolleitadoras),ES_331,Harvesters
+331,4,Maquines (recol·lectores),Maq. (Recol·lectores),ES_331,Harvesters
+331,5,Maquines (recol·lectores),Maquinaria (Maq. (Recol·lectores)),ES_331,Harvesters
+332,0,Maquinaria (Empacadoras),Maquinaria (Empacadoras),ES_330,Engines and machinery
+332,1,Maquinària (Empacadores),Maquinària (Empacadores),ES_330,Engines and machinery
+332,2,Makineria (Balers),Makineria (Balers),ES_330,Engines and machinery
+332,3,Máquinas (empacadoras),Máquinas (empacadoras),ES_330,Engines and machinery
+332,4,Maquinària (Empacadores),Maquinària (Empacadores),ES_330,Engines and machinery
+332,5,Maquinària (Empacadores),Maquinària (Empacadores),ES_330,Engines and machinery
+333,0,Maquinaria (autocargador/cosechadora forestal),Maquinaria (autocargador/cosech. forestal),ES_330,Engines and machinery
+333,1,Maquinaria (autocargador/cosechadora forestal),Maquinaria (autocargador/cosech. forestal),ES_330,Engines and machinery
+333,2,Maquinaria (autocargador/cosechadora forestal),Maquinaria (autocargador/cosech. forestal),ES_330,Engines and machinery
+333,3,Maquinaria (autocargador/cosechadora forestal),Maquinaria (autocargador/cosech. forestal),ES_330,Engines and machinery
+333,4,Maquinaria (autocargador/cosechadora forestal),Maquinaria (autocargador/cosech. forestal),ES_330,Engines and machinery
+333,5,Maquinaria (autocargador/cosechadora forestal),Maquinaria (autocargador/cosech. forestal),ES_330,Engines and machinery
+334,0,Escapes de vehículos (ligeros y pesados),Escapes de vehículos (ligeros y pesados),ES_332,Light or heavy weight vehicles
+334,1,Fuites de vehicles (lleugers i pesats),Fuites de vehicles (lleugers i pesats),ES_332,Light or heavy weight vehicles
+334,2,Ibilgailuen ihesak (argia eta astuna),Ibilgailuen ihesak (argia eta astuna),ES_332,Light or heavy weight vehicles
+334,3,Exhausts de vehículos (liviáns e pesados),Exhausts de vehículos (liviáns e pesados),ES_332,Light or heavy weight vehicles
+334,4,Fuites de vehicles (lleugers i pesats),Fuites de vehicles (lleugers i pesats),ES_332,Light or heavy weight vehicles
+334,5,Fuites de vehicles (lleugers i pesats),Fuites de vehicles (lleugers i pesats),ES_332,Light or heavy weight vehicles
+335,0,"Quema intencionada de vehículos (delincuencia, vandalismo)","Quema intencionada de vehículos (delincuencia, vandalismo)",ES_330,Engines and machinery
+335,1,"Crema intencionada de vehicles (delinqüència, vandalisme)","Crema intencionada de vehicles (delinqüència, vandalisme)",ES_330,Engines and machinery
+335,2,"Ibilgailuen erretzea gogorra (krimena, bandalismoa)","Ibilgailuen erretzea gogorra (krimena, bandalismoa)",ES_330,Engines and machinery
+335,3,"Queimadura intencionada de vehículos (crime, vandalismo)","Queimadura intencionada de vehículos (crime, vandalismo)",ES_330,Engines and machinery
+335,4,"Crema intencionada de vehicles (delinqüència, vandalisme)","Crema intencionada de vehicles (delinqüència, vandalisme)",ES_330,Engines and machinery
+335,5,"Crema intencionada de vehicles (delinqüència, vandalisme)","Crema intencionada de vehicles (delinqüència, vandalisme)",ES_330,Engines and machinery
+336,0,"Accidentes de vehículos (incendios fortuitos, accidentes de tráfico, etc.)","Accidentes de vehículos (incendios fortuitos, accidentes de tráfico, etc.)",ES_333,Vehicle accident
+336,1,"Accidents de vehicles (incendis fortuïts, accidents de trànsit, etc.)","Accidents de vehicles (incendis fortuïts, accidents de trànsit, etc.)",ES_333,Vehicle accident
+336,2,"Ibilgailuen istripuak (ausazko sutea, trafiko istripuak, etab.)","Ibilgailuen istripuak (ausazko sutea, trafiko istripuak, etab.)",ES_333,Vehicle accident
+336,3,"Accidentes de vehículos (incendios aleatorios, accidentes de tráfico, etc.)","Accidentes de vehículos (incendios aleatorios, accidentes de tráfico, etc.)",ES_333,Vehicle accident
+336,4,"Accidents de vehicles (incendis fortuïts, accidents de trànsit, etc.)","Accidents de vehicles (incendis fortuïts, accidents de trànsit, etc.)",ES_333,Vehicle accident
+336,5,"Accidents de vehicles (incendis fortuïts, accidents de trànsit, etc.)","Accidents de vehicles (incendis fortuïts, accidents de trànsit, etc.)",ES_333,Vehicle accident
+337,0,Transformadores/generadores eléctricos (portátiles),Transformadores/generadores eléctricos (portátiles),ES_330,Engines and machinery
+337,1,Transformadors / generadors elèctrics (portàtils),Transformadors / generadors elèctrics (portàtils),ES_330,Engines and machinery
+337,2,Transformadore elektrikoak / sorgailuak (eramangarriak),Transformadore elektrikoak / sorgailuak (eramangarriak),ES_330,Engines and machinery
+337,3,Transformadores / xeradores eléctricos (portátiles),Transformadores / xeradores eléctricos (portátiles),ES_330,Engines and machinery
+337,4,Transformadors / generadors elèctrics (portàtils),Transformadors / generadors elèctrics (portàtils),ES_330,Engines and machinery
+337,5,Transformadors / generadors elèctrics (portàtils),Transformadors / generadors elèctrics (portàtils),ES_330,Engines and machinery
+340,0,Otras causas en actividades militares,Otras causas en actividades militares (sin especificar),ES_340,Army manoeuvres
+340,1,Altres causes en activitats militars,Altres causes en activitats militars (sense especificar),ES_340,Army manoeuvres
+340,2,Ekintza militarren beste kausak,Ekintza militarren beste kausak (zehaztugabea),ES_340,Army manoeuvres
+340,3,Outras causas en actividades militares,Outras causas en actividades militares (sen especificar),ES_340,Army manoeuvres
+340,4,Altres causes en activitats militars,Altres causes en activitats militars (sense especificar),ES_340,Army manoeuvres
+340,5,Altres causes en activitats militars,Altres causes en activitats militars (sense especificar),ES_340,Army manoeuvres
+341,0,Desarrollos de maniobras en campos de tiro,Desarrollos de maniobras en campos de tiro,ES_340,Army manoeuvres
+341,1,Desenvolupaments de maniobres en camps de tir,Desenvolupaments de maniobres en camps de tir,ES_340,Army manoeuvres
+341,2,Maniobrak garapenak tiro eremuetan,Maniobrak garapenak tiro eremuetan,ES_340,Army manoeuvres
+341,3,Evolución das manobras nos intervalos de tiro,Evolución das manobras nos intervalos de tiro,ES_340,Army manoeuvres
+341,4,Desenvolupaments de maniobres en camps de tir,Desenvolupaments de maniobres en camps de tir,ES_340,Army manoeuvres
+341,5,Desenvolupaments de maniobres en camps de tir,Desenvolupaments de maniobres en camps de tir,ES_340,Army manoeuvres
+342,0,Explosiones de artefactos abandonados,Explosiones de artefactos abandonados,ES_340,Army manoeuvres
+342,1,Explosions dartefactes,Explosions dartefactes,ES_340,Army manoeuvres
+342,2,Artifacts abandonados de explosiones,Artifacts abandonados de explosiones,ES_340,Army manoeuvres
+342,3,Explosións de artefactos abandonados,Explosións de artefactos abandonados,ES_340,Army manoeuvres
+342,4,Explosions dartefactes,Explosions dartefactes,ES_340,Army manoeuvres
+342,5,Explosions dartefactes,Explosions dartefactes,ES_340,Army manoeuvres
+350,0,Herramientas mecánicas (otras),Herramientas mecánicas (otras),ES_330,Engines and machinery
+350,1,Eines mecàniques (altres),Eines mecàniques (altres),ES_330,Engines and machinery
+350,2,Tresna mekanikoak (beste batzuk),Tresna mekanikoak (beste batzuk),ES_330,Engines and machinery
+350,3,Ferramentas mecánicas (outras),Ferramentas mecánicas (outras),ES_330,Engines and machinery
+350,4,Eines mecàniques (altres),Eines mecàniques (altres),ES_330,Engines and machinery
+350,5,Eines mecàniques (altres),Eines mecàniques (altres),ES_330,Engines and machinery
+351,0,Herramientas mecánicas (Desbrozadoras/astilladora),Herramientas mecánicas (Desbrozadoras),ES_330,Engines and machinery
+351,1,Eines mecàniques (Desbrossadores),Eines mecàniques (Desbrossadores),ES_330,Engines and machinery
+351,2,Tresna mekanikoak (Brotxatzaileak),Tresna mekanikoak (Brotxatzaileak),ES_330,Engines and machinery
+351,3,Ferramentas mecánicas (escobillas),Ferramentas mecánicas (escobillas),ES_330,Engines and machinery
+351,4,Eines mecàniques (Desbrossadores),Eines mecàniques (Desbrossadores),ES_330,Engines and machinery
+351,5,Eines mecàniques (Desbrossadores),Eines mecàniques (Desbrossadores),ES_330,Engines and machinery
+352,0,Herramientas mecánicas (Hiladora),Herramientas mecánicas (Hiladora),ES_330,Engines and machinery
+352,1,Eines mecàniques (filadora),Eines mecàniques (filadora),ES_330,Engines and machinery
+352,2,Mekaniko tresnak (Spinning),Mekaniko tresnak (Spinning),ES_330,Engines and machinery
+352,3,Ferramentas mecánicas (Spinning),Ferramentas mecánicas (Spinning),ES_330,Engines and machinery
+352,4,Eines mecàniques (filadora),Eines mecàniques (filadora),ES_330,Engines and machinery
+352,5,Eines mecàniques (filadora),Eines mecàniques (filadora),ES_330,Engines and machinery
+353,0,Herramientas mecánicas (Enfardadora),Herramientas mecánicas (Enfardadora),ES_330,Engines and machinery
+353,1,Eines mecàniques (Enfardadora),Eines mecàniques (Enfardadora),ES_330,Engines and machinery
+353,2,Mekaniko tresnak (Baler),Mekaniko tresnak (Baler),ES_330,Engines and machinery
+353,3,Ferramentas mecánicas (Baler),Ferramentas mecánicas (Baler),ES_330,Engines and machinery
+353,4,Eines mecàniques (Enfardadora),Eines mecàniques (Enfardadora),ES_330,Engines and machinery
+353,5,Eines mecàniques (Enfardadora),Eines mecàniques (Enfardadora),ES_330,Engines and machinery
+354,0,Herramientas mecánicas (Segadoras),Herramientas mecánicas (Segadoras),ES_330,Engines and machinery
+354,1,Eines mecàniques (Segadores),Eines mecàniques (Segadores),ES_330,Engines and machinery
+354,2,Tresneria mekanikoak (Mowers),Tresneria mekanikoak (Mowers),ES_330,Engines and machinery
+354,3,Ferramentas mecánicas (cortadores),Ferramentas mecánicas (cortadores),ES_330,Engines and machinery
+354,4,Eines mecàniques (Segadores),Eines mecàniques (Segadores),ES_330,Engines and machinery
+354,5,Eines mecàniques (Segadores),Eines mecàniques (Segadores),ES_330,Engines and machinery
+355,0,Herramientas mecánicas (bombas y motores de riego),Herr. mecánicas (bombas y motores de riego),ES_330,Engines and machinery
+355,1,Herramientas mecánicas (bombas y motores de riego),Herr. mecánicas (bombas y motores de riego),ES_330,Engines and machinery
+355,2,Herramientas mecánicas (bombas y motores de riego),Herr. mecánicas (bombas y motores de riego),ES_330,Engines and machinery
+355,3,Herramientas mecánicas (bombas y motores de riego),Herr. mecánicas (bombas y motores de riego),ES_330,Engines and machinery
+355,4,Herramientas mecánicas (bombas y motores de riego),Herr. mecánicas (bombas y motores de riego),ES_330,Engines and machinery
+355,5,Herramientas mecánicas (bombas y motores de riego),Herr. mecánicas (bombas y motores de riego),ES_330,Engines and machinery
+356,0,Herramientas mecánicas otras (conocidas),Herramientas mecánicas otras (conocidas),ES_330,Engines and machinery
+356,1,Eines mecàniques altres (conegudes),Eines mecàniques altres (conegudes),ES_330,Engines and machinery
+356,2,Beste tresna mekaniko batzuk (ezagunak),Beste tresna mekaniko batzuk (ezagunak),ES_330,Engines and machinery
+356,3,Outras ferramentas mecánicas (coñecidas),Outras ferramentas mecánicas (coñecidas),ES_330,Engines and machinery
+356,4,Eines mecàniques altres (conegudes),Eines mecàniques altres (conegudes),ES_330,Engines and machinery
+356,5,Eines mecàniques altres (conegudes),Eines mecàniques altres (conegudes),ES_330,Engines and machinery
+360,0,Herramientas manuales (otras),Herramientas manuales (otras),ES_330,Engines and machinery
+360,1,Eines manuals (altres),Eines manuals (altres),ES_330,Engines and machinery
+360,2,Eskuko tresnak (beste batzuk),Eskuko tresnak (beste batzuk),ES_330,Engines and machinery
+360,3,Ferramentas manuais (outras),Ferramentas manuais (outras),ES_330,Engines and machinery
+360,4,Eines manuals (altres),Eines manuals (altres),ES_330,Engines and machinery
+360,5,Eines manuals (altres),Eines manuals (altres),ES_330,Engines and machinery
+361,0,Herramientas manuales (Radial/Amoladora),Herramientas manuales (Radial/Amoladora),ES_330,Engines and machinery
+361,1,Eines manuals (Radial / Mola),Eines manuals (Radial / Mola),ES_330,Engines and machinery
+361,2,Hand tresnak (Radial / Grinder),Hand tresnak (Radial / Grinder),ES_330,Engines and machinery
+361,3,Ferramentas manuais (Radial / Grinder),Ferramentas manuais (Radial / Grinder),ES_330,Engines and machinery
+361,4,Eines manuals (Radial / Mola),Eines manuals (Radial / Mola),ES_330,Engines and machinery
+361,5,Eines manuals (Radial / Mola),Eines manuals (Radial / Mola),ES_330,Engines and machinery
+362,0,Herramientas manuales (Soldadura),Herramientas manuales (Soldadura),ES_330,Engines and machinery
+362,1,Eines manuals (Soldadura),Eines manuals (Soldadura),ES_330,Engines and machinery
+362,2,Eskuzko tresnak (Soldadura),Eskuzko tresnak (Soldadura),ES_330,Engines and machinery
+362,3,Ferramentas manuais (Soldadura),Ferramentas manuais (Soldadura),ES_330,Engines and machinery
+362,4,Eines manuals (Soldadura),Eines manuals (Soldadura),ES_330,Engines and machinery
+362,5,Eines manuals (Soldadura),Eines manuals (Soldadura),ES_330,Engines and machinery
+363,0,Herramientas manuales (Desbrozadora),Herramientas manuales (Desbrozadora),ES_330,Engines and machinery
+363,1,Eines manuals (Desbrossadora),Eines manuals (Desbrossadora),ES_330,Engines and machinery
+363,2,Eskuzko tresnak (eskuila ebakitzailea),Eskuzko tresnak (eskuila ebakitzailea),ES_330,Engines and machinery
+363,3,Ferramentas manuais (cortador de xesta),Ferramentas manuais (cortador de xesta),ES_330,Engines and machinery
+363,4,Eines manuals (Desbrossadora),Eines manuals (Desbrossadora),ES_330,Engines and machinery
+363,5,Eines manuals (Desbrossadora),Eines manuals (Desbrossadora),ES_330,Engines and machinery
+364,0,Herramientas manuales (Motosierras),Herramientas manuales (Motosierras),ES_330,Engines and machinery
+364,1,Eines manuals (Motoserres),Eines manuals (Motoserres),ES_330,Engines and machinery
+364,2,Eskuzko tresnak (Chainsaws),Eskuzko tresnak (Chainsaws),ES_330,Engines and machinery
+364,3,Ferramentas manuais (motoserras),Ferramentas manuais (motoserras),ES_330,Engines and machinery
+364,4,Eines manuals (Motoserres),Eines manuals (Motoserres),ES_330,Engines and machinery
+364,5,Eines manuals (Motoserres),Eines manuals (Motoserres),ES_330,Engines and machinery
+365,0,Herramientas manuales otras (conocidas),Herramientas manuales otras (conocidas),ES_330,Engines and machinery
+365,1,Eines manuals altres (conegudes),Eines manuals altres (conegudes),ES_330,Engines and machinery
+365,2,Eskuzko beste tresna batzuk (ezagunak),Eskuzko beste tresna batzuk (ezagunak),ES_330,Engines and machinery
+365,3,Outras ferramentas mecánicas (coñecidas),Outras ferramentas mecánicas (coñecidas),ES_330,Engines and machinery
+365,4,Eines manuals altres (conegudes),Eines manuals altres (conegudes),ES_330,Engines and machinery
+365,5,Eines manuals altres (conegudes),Eines manuals altres (conegudes),ES_330,Engines and machinery
+370,0,Escape de otras quemas controladas (conocidas),Escape de otras quemas controladas (conocidas),ES_296,Fires due other negligence cause
+370,1,Fuita daltres cremes controlades (conegudes),Fuita daltres cremes controlades (conegudes),ES_296,Fires due other negligence cause
+370,2,Iratzargailu kontrolatuetatik ihes egin (ezaguna),Iratzargailu kontrolatuetatik ihes egin (ezaguna),ES_296,Fires due other negligence cause
+370,3,Escape de outras queimaduras controladas (coñecidas),Escape de outras queimaduras controladas (coñecidas),ES_296,Fires due other negligence cause
+370,4,Fuita daltres cremes controlades (conegudes),Fuita daltres cremes controlades (conegudes),ES_296,Fires due other negligence cause
+370,5,Fuita daltres cremes controlades (conegudes),Fuita daltres cremes controlades (conegudes),ES_296,Fires due other negligence cause
+371,0,Escape de quema controlada en trabajos preventivos,Escape de quema controlada en trabajos preventivos,ES_296,Fires due other negligence cause
+371,1,Fuita dcrema controlada en treballs preventius,Fuita dcrema controlada en treballs preventius,ES_296,Fires due other negligence cause
+371,2,Kontrolatutako erretzea ihes egitea prebentziozko lanetan,Kontrolatutako erretzea ihes egitea prebentziozko lanetan,ES_296,Fires due other negligence cause
+371,3,Escape de combustión controlada en traballos preventivos,Escape de combustión controlada en traballos preventivos,ES_296,Fires due other negligence cause
+371,4,Fuita dcrema controlada en treballs preventius,Fuita dcrema controlada en treballs preventius,ES_296,Fires due other negligence cause
+371,5,Fuita dcrema controlada en treballs preventius,Fuita dcrema controlada en treballs preventius,ES_296,Fires due other negligence cause
+372,0,Escape de quema controlada para limpieza y regeneración de fincas ganaderas,Escape de quema controlada para limpieza y regeneración de fincas ganaderas,ES_296,Fires due other negligence cause
+372,1,Fuita dcrema controlada per a neteja i regeneració de finques ramaderes,Fuita dcrema controlada per a neteja i regeneració de finques ramaderes,ES_296,Fires due other negligence cause
+372,2,Abeltzaintzako ustiategien garbiketa eta birsorkuntza kontrolatzeko erretzea,Abeltzaintzako ustiategien garbiketa eta birsorkuntza kontrolatzeko erretzea,ES_296,Fires due other negligence cause
+372,3,Escape de combustión controlada para a limpeza e rexeneración das explotacións ganaderas,Escape de combustión controlada para a limpeza e rexeneración das explotacións ganaderas,ES_296,Fires due other negligence cause
+372,4,Fuita dcrema controlada per a neteja i regeneració de finques ramaderes,Fuita dcrema controlada per a neteja i regeneració de finques ramaderes,ES_296,Fires due other negligence cause
+372,5,Fuita dcrema controlada per a neteja i regeneració de finques ramaderes,Fuita dcrema controlada per a neteja i regeneració de finques ramaderes,ES_296,Fires due other negligence cause
+399,0,Otras causas no intencionales (conocidas),Otras causas no intencionales (conocidas),ES_296,Fires due other negligence cause
+399,1,Altres causes no intencionals (conegudes),Altres causes no intencionals (conegudes),ES_296,Fires due other negligence cause
+399,2,Beste nahigabeko arrazoiak (ezagunak),Beste nahigabeko arrazoiak (ezagunak),ES_296,Fires due other negligence cause
+399,3,Outras causas involuntarias (coñecidas),Outras causas involuntarias (coñecidas),ES_296,Fires due other negligence cause
+399,4,Altres causes no intencionals (conegudes),Altres causes no intencionals (conegudes),ES_296,Fires due other negligence cause
+399,5,Altres causes no intencionals (conegudes),Altres causes no intencionals (conegudes),ES_296,Fires due other negligence cause
+400,0,Intencionado,Intencionado,ES_400,Intentional
+400,1,Intencionat,Intencionat,ES_400,Intentional
+400,2,Nahitakoa,Nahitakoa,ES_400,Intentional
+400,3,Intencionado,Intencionado,ES_400,Intentional
+400,4,Intencionat,Intencionat,ES_400,Intentional
+400,5,Intencionat,Intencionat,ES_400,Intentional
+500,0,Desconocida,Desconocida,ES_500,Unknown
+500,1,Desconeguda,Desconeguda,ES_500,Unknown
+500,2,Ezezaguna,Ezezaguna,ES_500,Unknown
+500,3,Descoñecida,Descoñecida,ES_500,Unknown
+500,4,Desconeguda,Desconeguda,ES_500,Unknown
+500,5,Desconeguda,Desconeguda,ES_500,Unknown
+600,0,Reproducido,Reproducido,ES_600,Restart of fire
+600,1,Reproducció,Reproducció,ES_600,Restart of fire
+600,2,Berriz hasitakoa,Berriz hasitakoa,ES_600,Restart of fire
+600,3,Reproducido,Reproducido,ES_600,Restart of fire
+600,4,Reproducció,Reproducció,ES_600,Restart of fire
+600,5,Reproducció,Reproducció,ES_600,Restart of fire

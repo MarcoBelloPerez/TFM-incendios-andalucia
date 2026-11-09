@@ -25,6 +25,8 @@ PROV_AND = ["ALMERIA", "CADIZ", "CORDOBA", "GRANADA", "HUELVA", "JAEN", "MALAGA"
 
 def perimetros():
     f = RAW / "incendios" / "rediam_perimetros" / "incendios_historicos.gpkg"
+    if not f.exists():  # en el repositorio se guarda comprimido (límite de 100 MB de GitHub)
+        f = f"/vsizip/{f.with_suffix('.gpkg.zip').as_posix()}/incendios_historicos.gpkg"
     capas = [c for c, _ in pyogrio.list_layers(f) if c.startswith("incendios_") and c[10:].isdigit()]
     partes = []
     for c in capas:

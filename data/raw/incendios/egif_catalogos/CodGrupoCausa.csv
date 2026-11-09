@@ -1,0 +1,103 @@
+IdGrupoCausa,IdIdioma,Descripcion
+10,0,Naturales
+10,1,Naturals
+10,2,Naturalak
+10,3,Naturais
+10,4,Naturals
+10,5,Naturals
+21,0,Quema agrícola
+21,1,Crema agrícola
+21,2,Nekazal erreketak
+21,3,Queima agrícola
+21,4,Crema agrícola
+21,5,Crema agrícola
+22,0,Quemas ganaderas
+22,1,Cremes ganaderes
+22,2,Abeltzain erreketak
+22,3,Queimas gandeiras
+22,4,Cremes ganaderes
+22,5,Cremes ganaderes
+23,0,Trabajos forestales
+23,1,Treballs forestals
+23,2,Baso lanak 
+23,3,Traballos forestais
+23,4,Treballs forestals
+23,5,Treballs forestals
+24,0,Hogueras y barbacoas
+24,1,Fogueres i torrades
+24,2,Suak eta barbakoak
+24,3,Fogueiras e churrascos
+24,4,Fogueres i torrades
+24,5,Fogueres i torrades
+25,0,Fumadores
+25,1,Fumadors
+25,2,Erretzaileak
+25,3,Fumadores
+25,4,Fumadors
+25,5,Fumadors
+26,0,Eliminación de basuras y restos
+26,1,Eliminació d'escombraries i restes
+26,2,Zabor eta hondakin  kentzea
+26,3,Eliminación de lixo e restos
+26,4,Eliminació d'escombraries i restes
+26,5,Eliminació d'escombraries i restes
+28,0,Control de vegetación
+28,1,Control de vegetació
+28,2,landarediaren kontrola
+28,3,Control de vexetación
+28,4,Control de vegetació
+28,5,Control de vegetació
+29,0,Otras actividades o usos del monte
+29,1,Altres activitats o usos de la forest
+29,2,Beste mendi aktibitate edo erabilerak
+29,3,Outras actividades ou usos do 
+29,4,Altres activitats o usos de la forest
+29,5,Altres activitats o usos de la forest
+31,0,Ferrocarril
+31,1,Ferrocarril
+31,2,Trenbidea
+31,3,Ferrocarril
+31,4,Ferrocarril
+31,5,Ferrocarril
+32,0,Líneas eléctricas
+32,1,Línies elèctriques
+32,2,Linea elektrikoa
+32,3,Liñas eléctricas
+32,4,Línies elèctriques
+32,5,Línies elèctriques
+33,0,Motores y máquinas
+33,1,Motors i màquines
+33,2,Motorrak eta makinak
+33,3,Motores e máquinas
+33,4,Motors i màquines
+33,5,Motors i màquines
+34,0,Actividades militares
+34,1,Activitats militars
+34,2,Aktibitate militarrak
+34,3,Actividades militares
+34,4,Activitats militars
+34,5,Activitats militars
+37,0,Escapes de quemas controladas
+37,1,Fuga de cremes controlades
+37,2,Kontrolatutako erreketetako ihesak
+37,3,Escapes de queimas controladas
+37,4,Fuga de cremes controlades
+37,5,Fuga de cremes controlades
+40,0,Incendio intencionado
+40,1,Incendio intencionat
+40,2,Nahitako sutea
+40,3,Incendio intencionado
+40,4,Incendio intencionat
+40,5,Incendio intencionat
+50,0,Causa desconocida
+50,1,Causa desconeguda
+50,2,Arrazoi ezezaguna
+50,3,Causa descoñecida
+50,4,Causa desconeguda
+50,5,Causa desconeguda
+60,0,Incendio reproducido
+60,1,Incendi reproduit
+60,2,Berriz hasitako sutea
+60,3,Incendio reproducido
+60,4,Incendi reproduit
+60,5,Incendi reproduit

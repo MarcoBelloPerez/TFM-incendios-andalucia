@@ -1,0 +1,25 @@
+IdEstadoMasa,IdIdioma,EsPrincipal,EsComercial,DescripcionCorta,Descripcion
+1,0,True,False,R,Repoblado
+1,1,True,False,R,Repoblat
+1,2,True,False,R,Birpopulatu
+1,3,True,False,R,Repoboado
+1,4,True,False,R,Repoblat
+1,5,True,False,R,Repoblat
+2,0,True,False,MB,Monte bravo
+2,1,True,False,MB,Monte brau
+2,2,True,False,MB,Brave mount
+2,3,True,False,MB,Monte bravo
+2,4,True,False,MB,Monte brau
+2,5,True,False,MB,Monte brau
+3,0,True,True,F,Fustal
+3,1,True,True,F,Fustal
+3,2,True,True,F,Fustal
+3,3,True,True,F,Fustal
+3,4,True,True,F,Fustal
+3,5,True,True,F,Fustal
+4,0,True,False,L,Latizal
+4,1,True,False,L,Latizal
+4,2,True,False,L,Latizal
+4,3,True,False,L,Latizal
+4,4,True,False,L,Latizal
+4,5,True,False,L,Latizal
