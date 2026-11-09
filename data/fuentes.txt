@@ -1,65 +1,173 @@
 FUENTES DE DATOS - TFM INCENDIOS FORESTALES ANDALUCIA
 Fecha de descarga: noviembre 2026
 
-1. Estadistica General de Incendios Forestales (EGIF)
-   Organismo: Ministerio para la Transicion Ecologica y el Reto Demografico (MITECO) / MAPA
-   Web: https://www.miteco.gob.es/es/biodiversidad/temas/incendios-forestales/estadisticas-datos.html
-   Buscador y exportacion XML: https://servicio.mapa.gob.es/incendios/Search/Publico
-   Datos: partes de incendio de Andalucia 1990-2023 (localizacion, causa, superficie,
-          tiempos de deteccion/llegada/control/extincion, medios, meteorologia del parte)
-   Carpetas: data/raw/incendios/egif_xml, data/raw/incendios/egif_catalogos
-   Nota: 2024 y 2025 aun no publicados.
+Para cada fuente se indica: organismo, que informacion aporta, de donde sale,
+como se obtuvo y en que carpeta esta.
 
-2. Red de Informacion Ambiental de Andalucia (REDIAM) - Junta de Andalucia
-   Web: https://portalrediam.cica.es/descargas
-   Ruta: 06_RIESGOS_NATURALES_TECNOLOG/03_ACCIDENTES_DESASTRES/01_INCENDIOS/00_INCENDIOS
-   - Perimetros de areas recorridas por el fuego 1975-2025 (AreasRecorrFuego)
-     Carpeta: data/raw/incendios/rediam_perimetros
-   - Datos estadisticos del Plan INFOCA 2010-2023 (EstadisticaInfoca)
-     Carpeta: data/raw/recursos/infoca_estadisticas
-   - Memorias anuales del Plan INFOCA 2010-2018 (MemoriasInfoca)
-     Carpeta: data/raw/recursos/infoca_memorias
+======================================================================
+1. ESTADISTICA GENERAL DE INCENDIOS FORESTALES (EGIF)
+======================================================================
+Organismo:   Ministerio para la Transicion Ecologica (MITECO) / Ministerio de Agricultura (MAPA)
+Web:         https://www.miteco.gob.es/es/biodiversidad/temas/incendios-forestales/estadisticas-datos.html
+Origen:      Base de datos nacional con un "parte de incendio" por cada siniestro, que rellenan
+             las comunidades autonomas (en Andalucia, el Plan INFOCA).
+Informacion: Partes de Andalucia 1990-2023 (34.055 registros):
+             - localizacion (provincia, municipio, coordenadas)
+             - causa y motivacion
+             - fecha y hora de deteccion, llegada de primeros medios terrestres y aereos,
+               incendio controlado y extinguido -> TIEMPOS DE RESPUESTA
+             - medios que intervinieron: personal, aeronaves, descargas, autobombas
+             - meteorologia anotada en el parte (temperatura, humedad, viento)
+             - modelo de combustible y tipo de fuego
+             - superficie quemada arbolada y no arbolada
+Como se obtuvo:
+             1) En el buscador publico https://servicio.mapa.gob.es/incendios/Search/Publico
+                se filtra por Comunidad Autonoma = Andalucia y un año.
+             2) Se usa la opcion "Exportacion de datos -> Exportar XML resultado de la
+                busqueda" con todos los capitulos del parte marcados.
+             3) Se descarga un zip con el XML. Se repitio año a año de 1990 a 2023 de forma
+                automatica con el script src/download/egif_download.py.
+             4) Los codigos numericos del XML (causa, tipo de medio, provincia...) se traducen
+                con las tablas de la plantilla Access oficial "PlantillaEgifWebDetalle.mdb"
+                (enlace en el mismo buscador), exportadas a CSV con
+                src/processing/egif_catalogos.py.
+             5) src/processing/egif_parse.py convierte los XML en tablas.
+Carpetas:    data/raw/incendios/egif_xml        (XML originales, un zip por año)
+             data/raw/incendios/egif_catalogos  (tablas de codigos)
+             docs/referencias                   (manual del parte y de la exportacion)
+Limitacion:  2024 y 2025 aun no publicados. Partes anteriores a ~2000 sin coordenadas
+             (se usa el centroide del municipio).
 
-3. Plan INFOCA 2025 - Junta de Andalucia
-   Cuadernillo: https://cdn.juntadeandalucia.es/sites/default/files/inline-files/2025/05/2_cuadernillo_plan_infoca.pdf
-   Revista:     https://cdn.juntadeandalucia.es/sites/default/files/inline-files/2025/05/5_revista_trofeo_infoca.pdf
-   Carpeta: data/raw/recursos/infoca_2025
+======================================================================
+2. PERIMETROS DE INCENDIOS - REDIAM (Junta de Andalucia)
+======================================================================
+Organismo:   Red de Informacion Ambiental de Andalucia (REDIAM), Consejeria de Sostenibilidad
+Origen:      Cartografia de areas recorridas por el fuego obtenida a partir de imagenes de
+             satelite (Landsat, Sentinel...), un poligono por incendio.
+Informacion: Perimetros 1975-2025 (una capa por año), con año, provincia, municipio,
+             sensor y resolucion.
+Como se obtuvo:
+             1) Portal de descargas https://portalrediam.cica.es/descargas
+             2) Carpeta 06_RIESGOS_NATURALES_TECNOLOG / 03_ACCIDENTES_DESASTRES /
+                01_INCENDIOS / 00_INCENDIOS / AreasRecorrFuego / InfGeografica /
+                InfVectorial / Gpkg
+             3) Descarga directa del fichero incendios_historicos.gpkg desde
+                https://portalrediam.cica.es/repositorio/06_RIESGOS_NATURALES_TECNOLOG/03_ACCIDENTES_DESASTRES/01_INCENDIOS/00_INCENDIOS/AreasRecorrFuego/InfGeografica/InfVectorial/Gpkg/incendios_historicos.gpkg
+             4) Se guarda comprimido en zip porque supera los 100 MB que permite GitHub.
+Carpeta:     data/raw/incendios/rediam_perimetros
 
-4. NASA FIRMS (Fire Information for Resource Management System)
-   Web: https://firms.modaps.eosdis.nasa.gov/
-   Datos: focos de calor MODIS (2001-2025) y VIIRS S-NPP (2012-2025), Espana, recortados a Andalucia
-   Descarga: https://firms.modaps.eosdis.nasa.gov/data/country/
-   Carpeta: data/raw/incendios/firms
+======================================================================
+3. ESTADISTICAS Y MEMORIAS DEL PLAN INFOCA - REDIAM (Junta de Andalucia)
+======================================================================
+Origen:      Informes oficiales del dispositivo de extincion de incendios de Andalucia.
+Informacion: - Datos estadisticos 2010-2023: conatos, incendios y superficie por provincia,
+               causas, comparativa decenal.
+             - Memorias 2010-2018: personal (funcionarios y operativo), numero y tipo de
+               aeronaves, autobombas, CEDEFO, UMMT, presupuesto de prevencion y extincion,
+               tiempo de respuesta medio.
+Como se obtuvo:
+             Mismo portal REDIAM, carpetas 00_INCENDIOS/EstadisticaInfoca/Documentos y
+             00_INCENDIOS/MemoriasInfoca/Documentos. Descarga directa de cada PDF:
+             .../EstadisticaInfoca/Documentos/DatosEstadisticos_PlanInfoca<AÑO>.pdf
+             .../MemoriasInfoca/Documentos/MemoriaInfoca<AÑO>.pdf
+             Las cifras de recursos se extrajeron leyendo el texto de los PDF (pdfplumber)
+             y se pasaron a mano a data/processed/infoca_recursos_anuales.csv.
+Carpetas:    data/raw/recursos/infoca_estadisticas
+             data/raw/recursos/infoca_memorias
 
-5. Instituto Geografico Nacional (IGN) / CNIG
-   Centro de descargas: https://centrodedescargas.cnig.es/CentroDescargas/home
-   Servicio WCS usado: https://servicios.idee.es/wcs-inspire/mdt (cobertura Elevacion25830_200)
-   Datos: Modelo Digital del Terreno de 200 m, EPSG:25830
-   Carpeta: data/raw/terreno
+======================================================================
+4. PLAN INFOCA 2025 Y RECURSOS 2019-2026
+======================================================================
+Origen:      Documentacion oficial de la Junta de Andalucia y notas de prensa (no hay
+             memorias publicas despues de 2018).
+Como se obtuvo:
+             - Descarga directa de los PDF oficiales de la presentacion del Plan INFOCA 2025:
+               https://cdn.juntadeandalucia.es/sites/default/files/inline-files/2025/05/2_cuadernillo_plan_infoca.pdf
+               https://cdn.juntadeandalucia.es/sites/default/files/inline-files/2025/05/5_revista_trofeo_infoca.pdf
+             - Busqueda en internet de las cifras de cada campaña (efectivos, aeronaves,
+               autobombas, presupuesto). Cada fila de infoca_recursos_anuales.csv indica
+               la fuente concreta:
+               https://ws040.juntadeandalucia.es/webconsejos/cgobierno/transparencia/240604/documentos/4Acuerdo.pdf
+               https://priegodigital.es/noticia/imprimirnoticia/13994
+               https://www.ecoticias.com/medio-ambiente/efectivos-tecnologia-andalucia-incendios
+               https://www.libertaddigital.com/andalucia/2020-06-18/andalucia-combate-los-incendios-con-el-plan-infoca-1276659330/
+               https://www.theolivepress.es/spain-news/2020/05/19/andalucia-invests-e171-million-into-prevention-of-forest-fires/
+               https://www.elespanol.com/espana/andalucia/20260616/junta-gobierno-espana-chocan-medios-aereos-sofocar-incendios-moreno-pide-aviones/1003744288121_0.html
+Carpeta:     data/raw/recursos/infoca_2025
+Limitacion:  Los datos de prensa deben verificarse; hay años incompletos (2019, 2021).
 
-6. ERA5 (Copernicus Climate Change Service / ECMWF) a traves de Open-Meteo
-   Web: https://open-meteo.com/en/docs/historical-weather-api
-   Datos: meteorologia horaria en el punto y la hora de deteccion de cada incendio >= 1 ha
-          (temperatura, humedad, viento, rachas, deficit de presion de vapor, humedad del suelo,
-          precipitacion de los 14 dias previos)
-   Carpeta: data/raw/meteo
+======================================================================
+5. FOCOS DE CALOR POR SATELITE - NASA FIRMS
+======================================================================
+Organismo:   NASA (Fire Information for Resource Management System)
+Origen:      Deteccion de anomalias termicas por los satelites MODIS (Terra/Aqua) y
+             VIIRS (Suomi NPP).
+Informacion: Focos en Andalucia: fecha y hora, coordenadas, potencia radiativa (FRP),
+             confianza. MODIS 2001-2025 y VIIRS 2012-2025.
+Como se obtuvo:
+             Descarga directa de los CSV anuales por pais (Espana) del archivo publico
+             https://firms.modaps.eosdis.nasa.gov/data/country/<sensor>/<año>/<sensor>_<año>_Spain.csv
+             y recorte al recuadro de Andalucia con src/download/otras_fuentes_download.py.
+Carpeta:     data/raw/incendios/firms
 
-7. AEMET OpenData (pendiente: requiere clave API gratuita)
-   Web: https://opendata.aemet.es/centrodedescargas/productosAEMET
-   Datos previstos: estaciones y valores climatologicos diarios de Andalucia
+======================================================================
+6. MODELO DIGITAL DEL TERRENO - IGN / CNIG
+======================================================================
+Organismo:   Instituto Geografico Nacional / Centro Nacional de Informacion Geografica
+Web:         https://centrodedescargas.cnig.es/CentroDescargas/home
+Informacion: Altitud a 200 m de resolucion (EPSG:25830). A partir de ella se calculan
+             pendiente y orientacion.
+Como se obtuvo:
+             Peticion al servicio web WCS INSPIRE del IGN (mismo dato que el centro de
+             descargas, sin descargar hoja a hoja), cobertura Elevacion25830_200,
+             recortada a Andalucia:
+             https://servicios.idee.es/wcs-inspire/mdt
+             Script: src/download/otras_fuentes_download.py
+Carpeta:     data/raw/terreno
 
-8. Recursos del Plan INFOCA 2019-2026 (datos recogidos manualmente en
-   data/processed/infoca_recursos_anuales.csv, cada fila indica su fuente)
-   - Acuerdo Consejo de Gobierno 04/06/2024:
-     https://ws040.juntadeandalucia.es/webconsejos/cgobierno/transparencia/240604/documentos/4Acuerdo.pdf
-   - https://priegodigital.es/noticia/imprimirnoticia/13994
-   - https://www.ecoticias.com/medio-ambiente/efectivos-tecnologia-andalucia-incendios
-   - https://www.libertaddigital.com/andalucia/2020-06-18/andalucia-combate-los-incendios-con-el-plan-infoca-1276659330/
-   - https://www.theolivepress.es/spain-news/2020/05/19/andalucia-invests-e171-million-into-prevention-of-forest-fires/
-   - https://www.elespanol.com/espana/andalucia/20260616/junta-gobierno-espana-chocan-medios-aereos-sofocar-incendios-moreno-pide-aviones/1003744288121_0.html
+======================================================================
+7. METEOROLOGIA ERA5 (Copernicus / ECMWF) a traves de Open-Meteo
+======================================================================
+Origen:      Reanalisis ERA5 del Centro Europeo de Prevision a Plazo Medio (ECMWF),
+             programa Copernicus. Open-Meteo lo ofrece por API gratuita sin clave.
+Informacion: Para cada incendio >= 1 ha con coordenadas (6.763): temperatura, humedad,
+             punto de rocio, viento y rachas, deficit de presion de vapor, humedad del suelo
+             a la hora de deteccion, y lluvia de los 7 y 14 dias anteriores.
+Como se obtuvo:
+             Una consulta por incendio a https://archive-api.open-meteo.com/v1/archive
+             con las coordenadas y fecha del parte EGIF.
+             Script: src/download/meteo_era5_openmeteo.py
+             Documentacion: https://open-meteo.com/en/docs/historical-weather-api
+Carpeta:     data/raw/meteo
 
-Otras fuentes de interes (no descargadas todavia)
-   - Almacen de datos climaticos regionalizados (IFCA): https://pti.climate.ifca.es/almacen-datos
-   - Modelos de combustible forestal de Andalucia (REDIAM, catalogo geonetwork)
-   - Mapa Forestal de Espana (MITECO) y CORINE Land Cover (Copernicus)
-   - EFFIS (European Forest Fire Information System): https://effis.jrc.ec.europa.eu/
+======================================================================
+8. AEMET OpenData (PENDIENTE)
+======================================================================
+Web:         https://opendata.aemet.es/centrodedescargas/productosAEMET
+Informacion prevista: estaciones y datos climatologicos diarios de Andalucia.
+Como se obtendra:
+             Requiere solicitar una clave API gratuita en
+             https://opendata.aemet.es/centrodedescargas/altaUsuario
+             Script preparado: src/download/aemet_download.py
+
+======================================================================
+OTRAS FUENTES DE INTERES (no descargadas todavia)
+======================================================================
+- Almacen de datos climaticos regionalizados (IFCA): https://pti.climate.ifca.es/almacen-datos
+- Modelos de combustible forestal de Andalucia (REDIAM, catalogo):
+  https://portalrediam.cica.es/geonetwork/static/api/records/d0624371-78d7-4e89-b9ef-8e76a294bc97
+- Mapa Forestal de España (MITECO) y CORINE Land Cover (Copernicus)
+- EFFIS (European Forest Fire Information System): https://effis.jrc.ec.europa.eu/
+
+======================================================================
+DE DONDE SALE CADA DATO PROCESADO (data/processed)
+======================================================================
+egif_incendios          <- EGIF (1) + terreno IGN (6) + enlace con perimetros REDIAM (2)
+egif_medios             <- EGIF (1)
+dataset_modelo          <- egif_incendios + ERA5 (7) + infoca_recursos_anuales
+era5_incendios          <- ERA5 (7)
+rediam_perimetros_*     <- REDIAM (2)
+firms_focos_andalucia   <- NASA FIRMS (5)
+mdt200_*.tif            <- IGN (6)
+infoca_recursos_anuales <- Memorias INFOCA (3) + Plan INFOCA 2025 y prensa (4)
+respuesta_resumen_*     <- EGIF (1), medianas por año y provincia
