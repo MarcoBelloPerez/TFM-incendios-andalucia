@@ -21,7 +21,7 @@ Informacion: Partes de Andalucia 1990-2023 (34.055 registros):
              - modelo de combustible y tipo de fuego
              - superficie quemada arbolada y no arbolada
 Como se obtuvo:
-             1) En el buscador publico https://servicio.mapa.gob.es/incendios/Search/Publico
+             1) En https://servicio.mapa.gob.es/incendios/Search/Publico
                 se filtra por Comunidad Autonoma = Andalucia y un año.
              2) Se usa la opcion "Exportacion de datos -> Exportar XML resultado de la
                 busqueda" con todos los capitulos del parte marcados.
