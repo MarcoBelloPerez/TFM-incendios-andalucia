@@ -7,5 +7,4 @@ data/interim/
 *.mdb
 docs/referencias/*.zip
 
-# Documentación (se subirá más adelante)
-*.md
+
