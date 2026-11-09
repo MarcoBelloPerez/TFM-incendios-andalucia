@@ -1,0 +1,65 @@
+FUENTES DE DATOS - TFM INCENDIOS FORESTALES ANDALUCIA
+Fecha de descarga: noviembre 2026
+
+1. Estadistica General de Incendios Forestales (EGIF)
+   Organismo: Ministerio para la Transicion Ecologica y el Reto Demografico (MITECO) / MAPA
+   Web: https://www.miteco.gob.es/es/biodiversidad/temas/incendios-forestales/estadisticas-datos.html
+   Buscador y exportacion XML: https://servicio.mapa.gob.es/incendios/Search/Publico
+   Datos: partes de incendio de Andalucia 1990-2023 (localizacion, causa, superficie,
+          tiempos de deteccion/llegada/control/extincion, medios, meteorologia del parte)
+   Carpetas: data/raw/incendios/egif_xml, data/raw/incendios/egif_catalogos
+   Nota: 2024 y 2025 aun no publicados.
+
+2. Red de Informacion Ambiental de Andalucia (REDIAM) - Junta de Andalucia
+   Web: https://portalrediam.cica.es/descargas
+   Ruta: 06_RIESGOS_NATURALES_TECNOLOG/03_ACCIDENTES_DESASTRES/01_INCENDIOS/00_INCENDIOS
+   - Perimetros de areas recorridas por el fuego 1975-2025 (AreasRecorrFuego)
+     Carpeta: data/raw/incendios/rediam_perimetros
+   - Datos estadisticos del Plan INFOCA 2010-2023 (EstadisticaInfoca)
+     Carpeta: data/raw/recursos/infoca_estadisticas
+   - Memorias anuales del Plan INFOCA 2010-2018 (MemoriasInfoca)
+     Carpeta: data/raw/recursos/infoca_memorias
+
+3. Plan INFOCA 2025 - Junta de Andalucia
+   Cuadernillo: https://cdn.juntadeandalucia.es/sites/default/files/inline-files/2025/05/2_cuadernillo_plan_infoca.pdf
+   Revista:     https://cdn.juntadeandalucia.es/sites/default/files/inline-files/2025/05/5_revista_trofeo_infoca.pdf
+   Carpeta: data/raw/recursos/infoca_2025
+
+4. NASA FIRMS (Fire Information for Resource Management System)
+   Web: https://firms.modaps.eosdis.nasa.gov/
+   Datos: focos de calor MODIS (2001-2025) y VIIRS S-NPP (2012-2025), Espana, recortados a Andalucia
+   Descarga: https://firms.modaps.eosdis.nasa.gov/data/country/
+   Carpeta: data/raw/incendios/firms
+
+5. Instituto Geografico Nacional (IGN) / CNIG
+   Centro de descargas: https://centrodedescargas.cnig.es/CentroDescargas/home
+   Servicio WCS usado: https://servicios.idee.es/wcs-inspire/mdt (cobertura Elevacion25830_200)
+   Datos: Modelo Digital del Terreno de 200 m, EPSG:25830
+   Carpeta: data/raw/terreno
+
+6. ERA5 (Copernicus Climate Change Service / ECMWF) a traves de Open-Meteo
+   Web: https://open-meteo.com/en/docs/historical-weather-api
+   Datos: meteorologia horaria en el punto y la hora de deteccion de cada incendio >= 1 ha
+          (temperatura, humedad, viento, rachas, deficit de presion de vapor, humedad del suelo,
+          precipitacion de los 14 dias previos)
+   Carpeta: data/raw/meteo
+
+7. AEMET OpenData (pendiente: requiere clave API gratuita)
+   Web: https://opendata.aemet.es/centrodedescargas/productosAEMET
+   Datos previstos: estaciones y valores climatologicos diarios de Andalucia
+
+8. Recursos del Plan INFOCA 2019-2026 (datos recogidos manualmente en
+   data/processed/infoca_recursos_anuales.csv, cada fila indica su fuente)
+   - Acuerdo Consejo de Gobierno 04/06/2024:
+     https://ws040.juntadeandalucia.es/webconsejos/cgobierno/transparencia/240604/documentos/4Acuerdo.pdf
+   - https://priegodigital.es/noticia/imprimirnoticia/13994
+   - https://www.ecoticias.com/medio-ambiente/efectivos-tecnologia-andalucia-incendios
+   - https://www.libertaddigital.com/andalucia/2020-06-18/andalucia-combate-los-incendios-con-el-plan-infoca-1276659330/
+   - https://www.theolivepress.es/spain-news/2020/05/19/andalucia-invests-e171-million-into-prevention-of-forest-fires/
+   - https://www.elespanol.com/espana/andalucia/20260616/junta-gobierno-espana-chocan-medios-aereos-sofocar-incendios-moreno-pide-aviones/1003744288121_0.html
+
+Otras fuentes de interes (no descargadas todavia)
+   - Almacen de datos climaticos regionalizados (IFCA): https://pti.climate.ifca.es/almacen-datos
+   - Modelos de combustible forestal de Andalucia (REDIAM, catalogo geonetwork)
+   - Mapa Forestal de Espana (MITECO) y CORINE Land Cover (Copernicus)
+   - EFFIS (European Forest Fire Information System): https://effis.jrc.ec.europa.eu/
